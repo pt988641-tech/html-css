@@ -4,7 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <title>Udaan 2026 College Fest</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -12,35 +11,47 @@
 
     <header>
         <h1>Udaan 2026 - College Fest</h1>
+
+        <nav>
+            <a href="#events">Events</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
-
-       <article>
-            <h2>Choose Your Fest Pass</h2>
-
-            <div class="pass">
-                <h3>Day Pass</h3>
-                <p>Price: ₹499</p>
-                <p>Perk: Access to all events for one day.</p>
-            </div>
-
-            <div class="pass full-pass">
-    <span class="popular-badge">Popular</span>
-
-    <h3>Full Pass</h3>
-    <p>Price: ₹999</p>
-    <p>Perk: Access to all three days of the fest.</p>
-</div>
-
-            <div class="pass">
-                <h3>VIP Pass</h3>
-                <p>Price: ₹1999</p>
-                <p>Perk: VIP seating and backstage access.</p>
-            </div>
-        </article>
 
     <main>
 
+        <!-- Pass Cards -->
         <article>
+            <h2>Choose Your Fest Pass</h2>
+
+            <div class="passes">
+
+                <div class="pass">
+                    <h3>Day Pass</h3>
+                    <p>Price: ₹499</p>
+                    <p>Perk: Access to all events for one day.</p>
+                </div>
+
+                <div class="pass full-pass">
+                    <span class="popular-badge">Popular</span>
+                    <h3>Full Pass</h3>
+                    <p>Price: ₹999</p>
+                    <p>Perk: Access to all three days of the fest.</p>
+                </div>
+
+                <div class="pass">
+                    <h3>VIP Pass</h3>
+                    <p>Price: ₹1999</p>
+                    <p>Perk: VIP seating and backstage access.</p>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- Events -->
+        <article id="events">
             <h2>Events</h2>
 
             <p class="highlight">
@@ -50,6 +61,7 @@
             </p>
         </article>
 
+        <!-- Guests -->
         <article>
             <h2>Guests</h2>
 
@@ -60,6 +72,54 @@
             </p>
         </article>
 
+        <!-- Day 1 Schedule -->
+        <article id="schedule">
+            <h2>Day 1 Schedule</h2>
+
+            <div class="schedule">
+
+                <div class="slot">
+                    <h3>10:00</h3>
+                    <p>Inauguration Ceremony and Welcome Speech</p>
+                </div>
+
+                <div class="slot">
+                    <h3>11:00</h3>
+                    <p>Dance Competition</p>
+                </div>
+
+                <div class="slot">
+                    <h3>12:00</h3>
+                    <p>Music Show</p>
+                </div>
+
+                <div class="slot">
+                    <h3>02:00</h3>
+                    <p>Fashion Show and Prize Distribution</p>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- Event Gallery -->
+        <article id="gallery">
+            <h2>Event Gallery</h2>
+
+            <div class="gallery">
+
+                <div class="tile">1</div>
+                <div class="tile">2</div>
+                <div class="tile">3</div>
+                <div class="tile">4</div>
+                <div class="tile">5</div>
+                <div class="tile">6</div>
+                <div class="tile">7</div>
+                <div class="tile">8</div>
+
+            </div>
+        </article>
+
+        <!-- Contact -->
         <article id="contact">
             <h2>Contact</h2>
 
@@ -71,7 +131,9 @@
         </article>
 
     </main>
-<a href="enquiry.html" class="register-btn">Register</a>
+
+    <a href="enquiry.html" class="register-btn">Register</a>
+
     <footer>
         <p>© 2026 Udaan College Fest. All Rights Reserved.</p>
     </footer>

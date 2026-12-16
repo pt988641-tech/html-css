@@ -8,10 +8,14 @@ header {
     background-color: rgb(34, 34, 34);
     color: white;
     padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 h1 {
     text-align: center;
+    margin: 0;
 }
 
 h2 {
@@ -27,21 +31,23 @@ p {
     font-weight: bold;
 }
 
+/* Contact */
 #contact {
     background-color: #DBEAFE;
     padding: 10px;
 }
 
-footer {
-    text-align: center;
-}
 /* Group Selector */
 h1, h2 {
     font-family: Georgia, serif;
     letter-spacing: 2px;
 }
 
-/* Descendant Selector */
+/* Footer Descendant Selector */
+footer {
+    text-align: center;
+}
+
 footer p {
     background-color: darkblue;
     color: white;
@@ -49,27 +55,24 @@ footer p {
     font-weight: bold;
     text-align: center;
 }
-/* Pass Cards */
+
+/* Pass Cards Flexbox */
+.passes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 16px;
+}
+
 .pass {
     width: 220px;
     padding: 16px;
     border: 2px solid darkblue;
     margin: 12px;
-    display: inline-block;
     box-sizing: border-box;
 }
-/* Register Button */
-.register-btn {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background-color: darkblue;
-    color: white;
-    padding: 12px 20px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-}
+
+/* Popular Badge */
 .full-pass {
     position: relative;
 }
@@ -83,4 +86,80 @@ footer p {
     padding: 5px 10px;
     font-size: 14px;
     border-radius: 5px;
+}
+
+/* Register Button */
+.register-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: darkblue;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Day 1 Schedule Flexbox */
+.schedule {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.slot {
+    flex: 1;
+    background-color: #DBEAFE;
+    padding: 15px;
+}
+
+.slot:first-child {
+    flex: 2;
+}
+
+/* Event Gallery Grid */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 100px);
+    gap: 10px;
+}
+
+.tile {
+    background-color: #D97706;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tile:nth-child(4n+1) {
+    background-color: darkblue;
+}
+
+.tile:nth-child(4n+2) {
+    background-color: #D97706;
+}
+
+.tile:nth-child(4n+3) {
+    background-color: rgb(34, 34, 34);
+}
+
+.tile:nth-child(4n) {
+    background-color: #DBEAFE;
+    color: darkblue;
 }
