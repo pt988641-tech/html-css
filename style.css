@@ -163,3 +163,38 @@ nav a {
     background-color: #DBEAFE;
     color: darkblue;
 }
+/* Tablet Responsive */
+@media (max-width: 768px) {
+
+    .passes {
+        flex-direction: column;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(4, 100px);
+    }
+
+}
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(8, 100px);
+    }
+
+}
