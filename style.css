@@ -49,3 +49,38 @@ footer p {
     font-weight: bold;
     text-align: center;
 }
+/* Pass Cards */
+.pass {
+    width: 220px;
+    padding: 16px;
+    border: 2px solid darkblue;
+    margin: 12px;
+    display: inline-block;
+    box-sizing: border-box;
+}
+/* Register Button */
+.register-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: darkblue;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.full-pass {
+    position: relative;
+}
+
+.popular-badge {
+    position: absolute;
+    top: -12px;
+    right: -10px;
+    background-color: darkred;
+    color: white;
+    padding: 5px 10px;
+    font-size: 14px;
+    border-radius: 5px;
+}
